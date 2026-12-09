@@ -1,0 +1,32 @@
+{
+  "name": "iec62443-browser-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Locally hosted browser toolkit for IEC 62443 control review, SL-T estimation, zone/conduit SL gaps and 5x5 risk prioritization.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "extract": "python3 scripts/extract_questions.py",
+    "reproduce": "tsx scripts/reproduce.ts"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

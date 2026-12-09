@@ -1,0 +1,1199 @@
+{
+  "version": "1.0.0",
+  "source": "data/iec62443_question_matrix.csv",
+  "sourceSha256": "3c5225725608f759915f09ee0ec8e11d47d4757fb10517b6b636183fd89f6200",
+  "counts": {
+    "general": 3,
+    "policies": 20,
+    "system": 55,
+    "component": 29,
+    "total": 107
+  },
+  "questions": [
+    {
+      "id": "GEN-01",
+      "group": "general",
+      "part": "62443-1-1",
+      "reference": "Reference model",
+      "topic": "Concepts and models",
+      "csf": [
+        "ID.AM"
+      ],
+      "text": "Has the system under consideration been described with a documented reference model (for example a Purdue-style functional hierarchy) that all assessment participants use?"
+    },
+    {
+      "id": "GEN-02",
+      "group": "general",
+      "part": "62443-1-1",
+      "reference": "Foundational requirements",
+      "topic": "Concepts and models",
+      "csf": [
+        "GV.PO"
+      ],
+      "text": "Are the seven foundational requirements (FR1-FR7) used as the organizing structure for security requirements and findings?"
+    },
+    {
+      "id": "GEN-03",
+      "group": "general",
+      "part": "62443-1-1",
+      "reference": "Security levels",
+      "topic": "Concepts and models",
+      "csf": [
+        "GV.RM"
+      ],
+      "text": "Is the security-level concept (SL-T, SL-C, SL-A) defined and understood by the asset owner, integrators and suppliers involved?"
+    },
+    {
+      "id": "POL-01",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Security policy",
+      "topic": "Security program",
+      "csf": [
+        "GV.PO"
+      ],
+      "text": "Is there an OT cybersecurity policy approved by site management with a named accountable owner?"
+    },
+    {
+      "id": "POL-02",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Roles and responsibilities",
+      "topic": "Security program",
+      "csf": [
+        "GV.RR"
+      ],
+      "text": "Are OT security roles and responsibilities defined across operations, engineering, IT and safety functions?"
+    },
+    {
+      "id": "POL-03",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Awareness and training",
+      "topic": "Security program",
+      "csf": [
+        "PR.AT"
+      ],
+      "text": "Do personnel with access to the control system receive role-based security awareness training at least annually?"
+    },
+    {
+      "id": "POL-04",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Personnel security",
+      "topic": "Security program",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Are access rights reviewed and adjusted when employees or contractors change role or leave?"
+    },
+    {
+      "id": "POL-05",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Asset inventory",
+      "topic": "Security program",
+      "csf": [
+        "ID.AM"
+      ],
+      "text": "Is an up-to-date inventory maintained of control system hardware, software, firmware versions and network connections?"
+    },
+    {
+      "id": "POL-06",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Risk management",
+      "topic": "Security program",
+      "csf": [
+        "ID.RA"
+      ],
+      "text": "Is a control system risk assessment performed periodically and after significant changes?"
+    },
+    {
+      "id": "POL-07",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Configuration management",
+      "topic": "Security program",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Are control system configuration changes governed by a documented management-of-change process that includes a security review?"
+    },
+    {
+      "id": "POL-08",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Remote access policy",
+      "topic": "Security program",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Is there a documented policy for remote access to the control system covering approval, logging and time limits?"
+    },
+    {
+      "id": "POL-09",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Physical security",
+      "topic": "Security program",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Are control cabinets, network equipment and engineering workstations physically protected against unauthorized access?"
+    },
+    {
+      "id": "POL-10",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Removable media",
+      "topic": "Security program",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Is there an enforced policy governing removable media and portable devices in production areas?"
+    },
+    {
+      "id": "POL-11",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Incident response",
+      "topic": "Security program",
+      "csf": [
+        "RS.MA",
+        "RC.RP"
+      ],
+      "text": "Is there an OT-specific incident response plan that has been exercised within the last 12 months?"
+    },
+    {
+      "id": "POL-12",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Backup and restore",
+      "topic": "Security program",
+      "csf": [
+        "PR.DS",
+        "RC.RP"
+      ],
+      "text": "Are backup and restore procedures defined for controller programs, HMI projects and server images?"
+    },
+    {
+      "id": "POL-13",
+      "group": "policies",
+      "part": "62443-2-1",
+      "reference": "Program review",
+      "topic": "Security program",
+      "csf": [
+        "ID.IM",
+        "GV.OV"
+      ],
+      "text": "Is the effectiveness of the OT security program reviewed and improved on a defined schedule?"
+    },
+    {
+      "id": "POL-14",
+      "group": "policies",
+      "part": "62443-2-3",
+      "reference": "Patch evaluation",
+      "topic": "Patch management",
+      "csf": [
+        "ID.RA",
+        "PR.PS"
+      ],
+      "text": "Is there a documented process for evaluating the applicability and urgency of security patches for control system components?"
+    },
+    {
+      "id": "POL-15",
+      "group": "policies",
+      "part": "62443-2-3",
+      "reference": "Patch qualification",
+      "topic": "Patch management",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Are patches tested in a representative environment or qualified by the product supplier before deployment?"
+    },
+    {
+      "id": "POL-16",
+      "group": "policies",
+      "part": "62443-2-3",
+      "reference": "Patch exceptions",
+      "topic": "Patch management",
+      "csf": [
+        "ID.RA"
+      ],
+      "text": "Is there a defined exception process, with compensating countermeasures, for components that cannot be patched?"
+    },
+    {
+      "id": "POL-17",
+      "group": "policies",
+      "part": "62443-2-3",
+      "reference": "Vulnerability intake",
+      "topic": "Patch management",
+      "csf": [
+        "ID.RA"
+      ],
+      "text": "Are supplier advisories and public vulnerability notices for installed control system products monitored and triaged?"
+    },
+    {
+      "id": "POL-18",
+      "group": "policies",
+      "part": "62443-2-4",
+      "reference": "Integrator requirements",
+      "topic": "Service providers",
+      "csf": [
+        "GV.SC"
+      ],
+      "text": "Do contracts with system integrators include explicit security requirements aligned with IEC 62443?"
+    },
+    {
+      "id": "POL-19",
+      "group": "policies",
+      "part": "62443-2-4",
+      "reference": "Service provider accounts",
+      "topic": "Service providers",
+      "csf": [
+        "GV.SC",
+        "PR.AA"
+      ],
+      "text": "Are service-provider accounts individual, time-limited and revoked at the end of each engagement?"
+    },
+    {
+      "id": "POL-20",
+      "group": "policies",
+      "part": "62443-2-4",
+      "reference": "Service provider practices",
+      "topic": "Service providers",
+      "csf": [
+        "GV.SC"
+      ],
+      "text": "Are integrators required to follow defined hardening, malware-scanning and handover procedures?"
+    },
+    {
+      "id": "SYS-01",
+      "group": "system",
+      "part": "62443-3-2",
+      "reference": "ZCR 1",
+      "topic": "Zones and risk assessment",
+      "csf": [
+        "ID.AM"
+      ],
+      "text": "Has the system under consideration been formally identified, including its boundary and external access points?"
+    },
+    {
+      "id": "SYS-02",
+      "group": "system",
+      "part": "62443-3-2",
+      "reference": "ZCR 3",
+      "topic": "Zones and risk assessment",
+      "csf": [
+        "PR.IR"
+      ],
+      "text": "Has the system under consideration been partitioned into documented zones and conduits?"
+    },
+    {
+      "id": "SYS-03",
+      "group": "system",
+      "part": "62443-3-2",
+      "reference": "ZCR 5",
+      "topic": "Zones and risk assessment",
+      "csf": [
+        "ID.RA"
+      ],
+      "text": "Has a detailed risk assessment been performed for each zone and conduit, resulting in an assigned SL-T?"
+    },
+    {
+      "id": "SYS-04",
+      "group": "system",
+      "part": "62443-3-2",
+      "reference": "ZCR 6",
+      "topic": "Zones and risk assessment",
+      "csf": [
+        "ID.RA"
+      ],
+      "text": "Are the achieved security levels (SL-A) and the cybersecurity requirements of each zone formally documented?"
+    },
+    {
+      "id": "SYS-05",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.1",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Are all human users uniquely identified and authenticated on every interface that grants access to the control system?"
+    },
+    {
+      "id": "SYS-06",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.2",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Are software processes and devices identified and authenticated before they are allowed to communicate?"
+    },
+    {
+      "id": "SYS-07",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.3",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Are user accounts centrally managed, including creation, modification, disabling and removal?"
+    },
+    {
+      "id": "SYS-08",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.4",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Are identifiers managed consistently by user, group, role or interface?"
+    },
+    {
+      "id": "SYS-09",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.5",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Are authenticators such as passwords, keys and tokens changed from defaults and protected in storage and transit?"
+    },
+    {
+      "id": "SYS-10",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.6",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Is any wireless access to the control system identified, authorized and monitored?"
+    },
+    {
+      "id": "SYS-11",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.7",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Is password strength (length, complexity, lifetime) enforced wherever passwords are used?"
+    },
+    {
+      "id": "SYS-12",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.8",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Where public key infrastructure is used, are certificates issued, validated and revoked according to accepted practice?"
+    },
+    {
+      "id": "SYS-13",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.9",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Is public-key authentication validated, including certificate chain, revocation status and private-key protection?"
+    },
+    {
+      "id": "SYS-14",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.10",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Is authentication feedback obscured so that it does not reveal credentials?"
+    },
+    {
+      "id": "SYS-15",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.11",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Are repeated failed login attempts limited without endangering operator access in an emergency?"
+    },
+    {
+      "id": "SYS-16",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.12",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Is a system-use notification displayed before access is granted?"
+    },
+    {
+      "id": "SYS-17",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 1.13",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA",
+        "PR.IR"
+      ],
+      "text": "Is access from untrusted networks, including vendor remote access, monitored, controlled and explicitly approved?"
+    },
+    {
+      "id": "SYS-18",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 2.1",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Is authorization enforced so that users can perform only the actions assigned to their role?"
+    },
+    {
+      "id": "SYS-19",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 2.2",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Is wireless use restricted according to an accepted usage policy?"
+    },
+    {
+      "id": "SYS-20",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 2.3",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Is the use of portable and mobile devices, including USB media, restricted on control system assets?"
+    },
+    {
+      "id": "SYS-21",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 2.4",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Is the use of mobile code such as scripts and macros restricted on control system assets?"
+    },
+    {
+      "id": "SYS-22",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 2.5",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Do workstations lock after a period of inactivity where this is operationally acceptable?"
+    },
+    {
+      "id": "SYS-23",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 2.6",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Are remote sessions terminated automatically after inactivity or on request?"
+    },
+    {
+      "id": "SYS-24",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 2.7",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Is the number of concurrent sessions per interface or account limited?"
+    },
+    {
+      "id": "SYS-25",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 2.8",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Are security-relevant events such as access attempts, configuration changes and errors recorded in audit logs?"
+    },
+    {
+      "id": "SYS-26",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 2.9",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Is sufficient audit storage capacity allocated, with an alert before it is exhausted?"
+    },
+    {
+      "id": "SYS-27",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 2.10",
+      "topic": "FR2 Use control",
+      "csf": [
+        "DE.CM"
+      ],
+      "text": "Are personnel alerted, and is a defined response taken, when audit processing fails?"
+    },
+    {
+      "id": "SYS-28",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 2.11",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Are audit records time-stamped from a synchronized time source?"
+    },
+    {
+      "id": "SYS-29",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 2.12",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Can security-relevant actions be attributed to an individual user so they cannot be repudiated?"
+    },
+    {
+      "id": "SYS-30",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 3.1",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.DS"
+      ],
+      "text": "Is the integrity of transmitted information protected on conduits that require it?"
+    },
+    {
+      "id": "SYS-31",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 3.2",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Is malicious-code protection deployed at zone entry points and on hosts where it is feasible?"
+    },
+    {
+      "id": "SYS-32",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 3.3",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Is the correct operation of security functions verified during commissioning and maintenance?"
+    },
+    {
+      "id": "SYS-33",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 3.4",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.DS"
+      ],
+      "text": "Are unauthorized changes to software, firmware and configuration detected?"
+    },
+    {
+      "id": "SYS-34",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 3.5",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Are inputs to control interfaces and industrial processes validated for syntax and range?"
+    },
+    {
+      "id": "SYS-35",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 3.6",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.IR"
+      ],
+      "text": "Do outputs move to a predetermined state when normal operation cannot be maintained during an attack?"
+    },
+    {
+      "id": "SYS-36",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 3.7",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Do error messages avoid revealing information that could help an adversary?"
+    },
+    {
+      "id": "SYS-37",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 3.8",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.DS"
+      ],
+      "text": "Is the integrity of communication sessions protected, including rejection of invalid session identifiers?"
+    },
+    {
+      "id": "SYS-38",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 3.9",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Are audit records and audit tools protected from unauthorized access, modification and deletion?"
+    },
+    {
+      "id": "SYS-39",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 4.1",
+      "topic": "FR4 Data confidentiality",
+      "csf": [
+        "PR.DS"
+      ],
+      "text": "Is the confidentiality of sensitive information protected at rest and in transit where required?"
+    },
+    {
+      "id": "SYS-40",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 4.2",
+      "topic": "FR4 Data confidentiality",
+      "csf": [
+        "PR.DS"
+      ],
+      "text": "Is sensitive information purged from components that are decommissioned or reused?"
+    },
+    {
+      "id": "SYS-41",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 4.3",
+      "topic": "FR4 Data confidentiality",
+      "csf": [
+        "PR.DS"
+      ],
+      "text": "Where cryptography is used, are algorithms and key lengths in line with accepted practice?"
+    },
+    {
+      "id": "SYS-42",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 5.1",
+      "topic": "FR5 Restricted data flow",
+      "csf": [
+        "PR.IR"
+      ],
+      "text": "Is the control network logically segmented from non-control networks, and has the segmentation been verified?"
+    },
+    {
+      "id": "SYS-43",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 5.2",
+      "topic": "FR5 Restricted data flow",
+      "csf": [
+        "PR.IR"
+      ],
+      "text": "Are zone boundaries protected by devices that enforce a deny-by-default rule set?"
+    },
+    {
+      "id": "SYS-44",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 5.3",
+      "topic": "FR5 Restricted data flow",
+      "csf": [
+        "PR.IR"
+      ],
+      "text": "Are general-purpose person-to-person communications such as email blocked from control zones?"
+    },
+    {
+      "id": "SYS-45",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 5.4",
+      "topic": "FR5 Restricted data flow",
+      "csf": [
+        "PR.IR"
+      ],
+      "text": "Are applications partitioned according to the zone and criticality of the data they handle?"
+    },
+    {
+      "id": "SYS-46",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 6.1",
+      "topic": "FR6 Timely response to events",
+      "csf": [
+        "DE.AE",
+        "RS.AN"
+      ],
+      "text": "Can authorized personnel and tools access audit logs on a read-only basis?"
+    },
+    {
+      "id": "SYS-47",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 6.2",
+      "topic": "FR6 Timely response to events",
+      "csf": [
+        "DE.CM"
+      ],
+      "text": "Is the control system continuously monitored for security events, for example through an IDS or SIEM correlation?"
+    },
+    {
+      "id": "SYS-48",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 7.1",
+      "topic": "FR7 Resource availability",
+      "csf": [
+        "PR.IR"
+      ],
+      "text": "Can the control system keep essential functions running during a denial-of-service event?"
+    },
+    {
+      "id": "SYS-49",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 7.2",
+      "topic": "FR7 Resource availability",
+      "csf": [
+        "PR.IR"
+      ],
+      "text": "Are resources constrained so that security functions cannot exhaust them?"
+    },
+    {
+      "id": "SYS-50",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 7.3",
+      "topic": "FR7 Resource availability",
+      "csf": [
+        "PR.DS",
+        "RC.RP"
+      ],
+      "text": "Are backups of user-level and system-level information taken regularly without affecting operations?"
+    },
+    {
+      "id": "SYS-51",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 7.4",
+      "topic": "FR7 Resource availability",
+      "csf": [
+        "RC.RP"
+      ],
+      "text": "Can the control system be recovered to a known secure state after a disruption, and has recovery been tested?"
+    },
+    {
+      "id": "SYS-52",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 7.5",
+      "topic": "FR7 Resource availability",
+      "csf": [
+        "PR.IR"
+      ],
+      "text": "Can the control system switch to and from emergency power without compromising its security state?"
+    },
+    {
+      "id": "SYS-53",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 7.6",
+      "topic": "FR7 Resource availability",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Are network and security settings defined in a hardening baseline and applied consistently, including on legacy HMIs?"
+    },
+    {
+      "id": "SYS-54",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 7.7",
+      "topic": "FR7 Resource availability",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Are unnecessary functions, ports, protocols and services disabled?"
+    },
+    {
+      "id": "SYS-55",
+      "group": "system",
+      "part": "62443-3-3",
+      "reference": "SR 7.8",
+      "topic": "FR7 Resource availability",
+      "csf": [
+        "ID.AM"
+      ],
+      "text": "Can a current component inventory of the control system be produced on request?"
+    },
+    {
+      "id": "CMP-01",
+      "group": "component",
+      "part": "62443-4-1",
+      "reference": "Practice 1 (SM)",
+      "topic": "Secure development lifecycle",
+      "csf": [
+        "GV.SC"
+      ],
+      "text": "Do the suppliers of installed components operate a documented secure development lifecycle, for example one certified to IEC 62443-4-1?"
+    },
+    {
+      "id": "CMP-02",
+      "group": "component",
+      "part": "62443-4-1",
+      "reference": "Practice 2 (SR)",
+      "topic": "Secure development lifecycle",
+      "csf": [
+        "GV.SC"
+      ],
+      "text": "Do suppliers document the security capabilities (SL-C) of their components?"
+    },
+    {
+      "id": "CMP-03",
+      "group": "component",
+      "part": "62443-4-1",
+      "reference": "Practice 3 (SD)",
+      "topic": "Secure development lifecycle",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Do suppliers document secure-by-default settings and the defense-in-depth assumptions of their components?"
+    },
+    {
+      "id": "CMP-04",
+      "group": "component",
+      "part": "62443-4-1",
+      "reference": "Practice 4 (SI)",
+      "topic": "Secure development lifecycle",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Can suppliers show that secure coding standards and static analysis are applied to component software?"
+    },
+    {
+      "id": "CMP-05",
+      "group": "component",
+      "part": "62443-4-1",
+      "reference": "Practice 5 (SVV)",
+      "topic": "Secure development lifecycle",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Have components undergone security testing such as fuzzing or penetration testing by the supplier or a third party?"
+    },
+    {
+      "id": "CMP-06",
+      "group": "component",
+      "part": "62443-4-1",
+      "reference": "Practice 6 (DM)",
+      "topic": "Secure development lifecycle",
+      "csf": [
+        "ID.RA"
+      ],
+      "text": "Do suppliers operate a vulnerability handling process with published security advisories?"
+    },
+    {
+      "id": "CMP-07",
+      "group": "component",
+      "part": "62443-4-1",
+      "reference": "Practice 7 (SUM)",
+      "topic": "Secure development lifecycle",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Do suppliers provide qualified security updates with documented compatibility for the installed versions?"
+    },
+    {
+      "id": "CMP-08",
+      "group": "component",
+      "part": "62443-4-1",
+      "reference": "Practice 8 (SG)",
+      "topic": "Secure development lifecycle",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Do suppliers provide hardening and secure-deployment guidance for their products?"
+    },
+    {
+      "id": "CMP-09",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 1.1",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Do components support unique identification and authentication of human users?"
+    },
+    {
+      "id": "CMP-10",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 1.2",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Do components support identification and authentication of software processes and devices?"
+    },
+    {
+      "id": "CMP-11",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 1.5",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Do components allow default authenticators to be changed and protect stored authenticators?"
+    },
+    {
+      "id": "CMP-12",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 1.7",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Do components enforce configurable password strength?"
+    },
+    {
+      "id": "CMP-13",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 1.11",
+      "topic": "FR1 Identification and authentication",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Do components limit unsuccessful login attempts?"
+    },
+    {
+      "id": "CMP-14",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 2.1",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.AA"
+      ],
+      "text": "Do components support role-based authorization enforcement?"
+    },
+    {
+      "id": "CMP-15",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 2.8",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Do components generate audit records for security-relevant events?"
+    },
+    {
+      "id": "CMP-16",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 3.1",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.DS"
+      ],
+      "text": "Do components protect the integrity of the information they transmit?"
+    },
+    {
+      "id": "CMP-17",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 3.4",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.DS"
+      ],
+      "text": "Do components detect unauthorized changes to their software and configuration?"
+    },
+    {
+      "id": "CMP-18",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 4.1",
+      "topic": "FR4 Data confidentiality",
+      "csf": [
+        "PR.DS"
+      ],
+      "text": "Do components protect the confidentiality of sensitive information they store or transmit?"
+    },
+    {
+      "id": "CMP-19",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 4.3",
+      "topic": "FR4 Data confidentiality",
+      "csf": [
+        "PR.DS"
+      ],
+      "text": "Do components use current, accepted cryptographic algorithms?"
+    },
+    {
+      "id": "CMP-20",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 7.1",
+      "topic": "FR7 Resource availability",
+      "csf": [
+        "PR.IR"
+      ],
+      "text": "Do components maintain essential functions under denial-of-service conditions?"
+    },
+    {
+      "id": "CMP-21",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 7.3",
+      "topic": "FR7 Resource availability",
+      "csf": [
+        "PR.DS"
+      ],
+      "text": "Do components support backup of their configuration and programs?"
+    },
+    {
+      "id": "CMP-22",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 7.6",
+      "topic": "FR7 Resource availability",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Can component network and security settings be configured and reported against a baseline?"
+    },
+    {
+      "id": "CMP-23",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "CR 7.7",
+      "topic": "FR7 Resource availability",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Can unnecessary functions, ports and services be disabled on components?"
+    },
+    {
+      "id": "CMP-24",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "EDR 2.13",
+      "topic": "FR2 Use control",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Are physical diagnostic and test interfaces on embedded devices such as PLCs protected or disabled?"
+    },
+    {
+      "id": "CMP-25",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "EDR 3.10",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Do embedded devices support authenticated firmware updates?"
+    },
+    {
+      "id": "CMP-26",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "EDR 3.11",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Do embedded devices provide physical tamper resistance or tamper detection?"
+    },
+    {
+      "id": "CMP-27",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "EDR 3.14",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Do embedded devices verify the integrity of their firmware during boot?"
+    },
+    {
+      "id": "CMP-28",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "HDR 3.2",
+      "topic": "FR3 System integrity",
+      "csf": [
+        "PR.PS"
+      ],
+      "text": "Do host devices such as workstations, servers and HMIs support malicious-code protection?"
+    },
+    {
+      "id": "CMP-29",
+      "group": "component",
+      "part": "62443-4-2",
+      "reference": "NDR 5.2",
+      "topic": "FR5 Restricted data flow",
+      "csf": [
+        "PR.IR"
+      ],
+      "text": "Do network devices at zone boundaries support deny-by-default filtering?"
+    }
+  ]
+}

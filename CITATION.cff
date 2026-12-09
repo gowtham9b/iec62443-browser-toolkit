@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "IEC 62443 Browser Toolkit"
+abstract: >-
+  Locally hosted browser toolkit for IEC 62443-oriented ICS security assessment:
+  107-question control review, threat-profile SL-T estimation, zone and conduit
+  SL gap comparison, and 5x5 risk prioritization. Re-implementation of the toolkit
+  described in "A Reproducible Browser Toolkit for Factory Automation ICS Security
+  Evaluation and IEC 62443 Prioritization".
+type: software
+authors:
+  - family-names: Balasubramanian
+    given-names: Gowtham
+    email: gowthamkopite@gmail.com
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/gowtham9b/iec62443-browser-toolkit"
+keywords:
+  - IEC 62443
+  - industrial control systems
+  - operational technology
+  - security level
+  - zones and conduits
+  - risk assessment
